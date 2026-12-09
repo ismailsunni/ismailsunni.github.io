@@ -21,7 +21,7 @@ import {remarkHtml} from "./src/plugins/remark-html.js";
 export default defineConfig({
   site: site.url,
   base: import.meta.env.PROD ? site.baseUrl : '',
-  trailingSlash: "never",
+  trailingSlash: "ignore",
   integrations: [sitemap(), tailwind(), expressiveCode({
     plugins: [pluginLineNumbers(), pluginCollapsibleSections()],
     themes: ["github-dark", "github-light"],

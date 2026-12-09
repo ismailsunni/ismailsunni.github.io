@@ -87,6 +87,11 @@ export const categories = [
     href: "/search",
   },
   {
+    name: "Games",
+    iconClass: "ri-gamepad-line",
+    href: "/games/",
+  },
+  {
     name: "About",
     iconClass: "ri-information-line",
     href: "/about",
