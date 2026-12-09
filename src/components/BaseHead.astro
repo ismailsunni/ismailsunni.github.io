@@ -6,8 +6,8 @@ import GoogleAnalytics from '@/components/GoogleAnalytics.astro';
 import BusuanziAnalytics from '@/components/BusuanziAnalytics.astro';
 import getUrl from "@/utils/getUrl";
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const {description = site.description, mathjax = false, mermaid = false, ogImage:ogimage = ''} = Astro.props
-let ogImage =  ogimage || new URL(Astro.url.pathname, Astro.site?.href).href;
+const {description = site.description, mathjax = false, mermaid = false, ogImage:ogimage = '', article = false} = Astro.props
+const ogImage = new URL(getUrl(ogimage || site.avatar), Astro.site).href;
 let title = Astro.props.title ? `${Astro.props.title} - ${site.title}` : site.title;
 ---
 <head>
@@ -26,7 +26,7 @@ let title = Astro.props.title ? `${Astro.props.title} - ${site.title}` : site.ti
   <meta name="description" content={description}>
 
   <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
+  <meta property="og:type" content={article ? "article" : "website"}>
   <meta property="og:url" content={Astro.url}>
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
@@ -34,7 +34,7 @@ let title = Astro.props.title ? `${Astro.props.title} - ${site.title}` : site.ti
   <!-- <meta property="og:image:alt" content={site.description}/> -->
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:card" content={ogimage ? "summary_large_image" : "summary"}>
   <meta property="twitter:url" content={Astro.url}>
   <meta property="twitter:title" content={title}>
   <meta property="twitter:description" content={description}>
@@ -45,7 +45,7 @@ let title = Astro.props.title ? `${Astro.props.title} - ${site.title}` : site.ti
   <meta name="msapplication-config" content="/browserconfig.xml">
   <meta name="theme-color" content="#ffffff">
 
-  <link rel="sitemap" href={getUrl("/sitemap-0.xml")}>
+  <link rel="sitemap" href={getUrl("/sitemap-index.xml")}>
   <title>{title}</title>
   <script is:inline src={getUrl("/toggle-theme.js")}></script>
   {
@@ -54,7 +54,7 @@ let title = Astro.props.title ? `${Astro.props.title} - ${site.title}` : site.ti
 
   {
     mermaid &&
-    <script async type="text/javascript" src="https://cdn.bootcdn.net/ajax/libs/mermaid/10.9.0/mermaid.min.js"></script>
+    <script async type="text/javascript" src="https://cdn.jsdelivr.net/npm/mermaid@10.9.0/dist/mermaid.min.js"></script>
   }
   <GoogleAnalytics />
   <UmamiAnalytics />

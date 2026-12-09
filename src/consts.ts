@@ -25,7 +25,7 @@ import type {AnalyticsConfig} from "./types/analyticsTypes"
 export const site = {
   title: 'Ismail Sunni', // required
   favicon: '/favicon.svg', // required
-  description: 'Welcome to my independent blog website! ',
+  description: 'Ismail Sunni — software engineer at Camptocamp working on open source GIS and QGIS. Notes on QGIS, data, football, and travel.',
   author: "Ismail Sunni", // required
   avatar: '/avatar.png', // required
   url: 'https://ismailsunni.id', // required
@@ -117,11 +117,11 @@ export const infoLinks = [
     name: 'github',
     outlink: 'https://github.com/ismailsunni',
   },
-  // {
-  //   icon: 'ri-rss-fill',
-  //   name: 'rss',
-  //   outlink: '',
-  // }
+  {
+    icon: 'ri-rss-fill',
+    name: 'rss',
+    outlink: '/rss.xml',
+  },
 ]
 
 /**

@@ -5,6 +5,7 @@ import tailwind from '@astrojs/tailwind';
 import {site} from './src/consts.ts'
 import remarkDirective from "remark-directive";
 import expressiveCode from "astro-expressive-code";
+import {unified} from '@astrojs/markdown-remark';
 import {pluginLineNumbers} from '@expressive-code/plugin-line-numbers'
 import {pluginCollapsibleSections} from '@expressive-code/plugin-collapsible-sections'
 
@@ -31,7 +32,9 @@ export default defineConfig({
     themeCssSelector: (theme) => `[data-theme="${theme.type}"]`
   }), mdx()],
   markdown: {
-    remarkPlugins: [remarkModifiedTime, resetRemark, remarkDirective, remarkAsides({}), remarkCollapse({}), remarkGithubCard(), remarkButton(), remarkHtml()],
-    rehypePlugins: [lazyLoadImage],
+    processor: unified({
+      remarkPlugins: [remarkModifiedTime, resetRemark, remarkDirective, remarkAsides({}), remarkCollapse({}), remarkGithubCard(), remarkButton(), remarkHtml()],
+      rehypePlugins: [lazyLoadImage],
+    }),
   }
 });
