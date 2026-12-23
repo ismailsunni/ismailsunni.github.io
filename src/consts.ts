@@ -92,6 +92,11 @@ export const categories = [
     href: "/games/",
   },
   {
+    name: "PyTrivia",
+    iconClass: "ri-question-answer-line",
+    href: "/pytrivia/",
+  },
+  {
     name: "About",
     iconClass: "ri-information-line",
     href: "/about",

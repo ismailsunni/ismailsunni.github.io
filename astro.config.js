@@ -22,7 +22,7 @@ export default defineConfig({
   site: site.url,
   base: import.meta.env.PROD ? site.baseUrl : '',
   trailingSlash: "ignore",
-  integrations: [sitemap(), tailwind(), expressiveCode({
+  integrations: [sitemap({ customPages: [`${site.url}/games/`, `${site.url}/pytrivia/`] }), tailwind(), expressiveCode({
     plugins: [pluginLineNumbers(), pluginCollapsibleSections()],
     themes: ["github-dark", "github-light"],
     styleOverrides: {
