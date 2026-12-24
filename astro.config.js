@@ -1,7 +1,7 @@
 import {defineConfig} from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
-import tailwind from '@astrojs/tailwind';
+import tailwindcss from '@tailwindcss/vite';
 import {site} from './src/consts.ts'
 import remarkDirective from "remark-directive";
 import expressiveCode from "astro-expressive-code";
@@ -22,7 +22,7 @@ export default defineConfig({
   site: site.url,
   base: import.meta.env.PROD ? site.baseUrl : '',
   trailingSlash: "ignore",
-  integrations: [sitemap({ customPages: [`${site.url}/games/`, `${site.url}/pytrivia/`] }), tailwind(), expressiveCode({
+  integrations: [sitemap({ customPages: [`${site.url}/games/`, `${site.url}/pytrivia/`] }), expressiveCode({
     plugins: [pluginLineNumbers(), pluginCollapsibleSections()],
     themes: ["github-dark", "github-light"],
     styleOverrides: {
@@ -31,6 +31,9 @@ export default defineConfig({
     },
     themeCssSelector: (theme) => `[data-theme="${theme.type}"]`
   }), mdx()],
+  vite: {
+    plugins: [tailwindcss()],
+  },
   markdown: {
     processor: unified({
       remarkPlugins: [remarkModifiedTime, resetRemark, remarkDirective, remarkAsides({}), remarkCollapse({}), remarkGithubCard(), remarkButton(), remarkHtml()],

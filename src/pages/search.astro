@@ -16,7 +16,7 @@ import {t} from '@/i18n/utils'
         required
         maxlength="24"
         id="search"
-        class="block w-full rounded border border-opacity-40 mt-4 bg-skin-fill text-skin-base py-3 pl-10 pr-3 placeholder:italic placeholder:text-opacity-75 focus:border-skin-accent focus:outline-none"
+        class="block w-full rounded-sm border mt-4 bg-skin-fill text-skin-base py-3 pl-10 pr-3 placeholder:italic focus:border-skin-accent focus:outline-hidden"
         placeholder={t('search.placeholder')}
         type="search"
         name="search"
@@ -119,7 +119,7 @@ import {t} from '@/i18n/utils'
       return `
         <div class="my-5">
             <a
-              class="text-xl underline-offset-4 decoration-skin-base decoration-wavy hover:underline hover:decoration-sky-500 font-bold"
+              class="text-xl underline-offset-4 decoration-skin-base decoration-wavy hover:underline font-bold"
               href=${getUrl("/blog/") + slug}>${titleStr}
             </a>
             <div class="flex items-center my-2">

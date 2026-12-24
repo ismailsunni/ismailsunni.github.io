@@ -7,7 +7,7 @@ import BusuanziAnalytics from '@/components/BusuanziAnalytics.astro';
 import getUrl from "@/utils/getUrl";
 const canonicalURL = new URL(Astro.url.pathname.replace(/\/?$/, '/'), Astro.site);
 const {description = site.description, mathjax = false, mermaid = false, ogImage:ogimage = '', article = false} = Astro.props
-const ogImage = new URL(getUrl(ogimage || site.avatar), Astro.site).href;
+const ogImage = new URL(getUrl(ogimage || '/og-default.png'), Astro.site).href;
 let title = Astro.props.title ? `${Astro.props.title} - ${site.title}` : site.title;
 ---
 <head>
@@ -34,7 +34,7 @@ let title = Astro.props.title ? `${Astro.props.title} - ${site.title}` : site.ti
   <!-- <meta property="og:image:alt" content={site.description}/> -->
 
   <!-- Twitter -->
-  <meta property="twitter:card" content={ogimage ? "summary_large_image" : "summary"}>
+  <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content={canonicalURL}>
   <meta property="twitter:title" content={title}>
   <meta property="twitter:description" content={description}>

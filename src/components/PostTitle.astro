@@ -60,6 +60,6 @@ const currentDate = dayjs();
   </div>
   {
     currentDate.isAfter(mostRecentDate.add(6, 'month')) &&
-    <div class="shadow w-auto flex bg-skin-card p-2 rounded text-sm"><i class="ri-error-warning-line mr-1"/>{t('post.lastUpdatedTip1')} {formatDate(mostRecent)} {t('post.lastUpdatedTip2')} </div>
+    <div class="shadow-sm w-auto flex bg-skin-card p-2 rounded-sm text-sm"><i class="ri-error-warning-line mr-1"/>{t('post.lastUpdatedTip1')} {formatDate(mostRecent)} {t('post.lastUpdatedTip2')} </div>
   }
 </div>

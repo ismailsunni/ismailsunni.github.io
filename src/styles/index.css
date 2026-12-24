@@ -1,10 +1,32 @@
-@import url('./github-markdown.css');
-@import "remixicon/fonts/remixicon.css";
-@import "tocbot/dist/tocbot.css";
-@import "remark-aside.css";
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import './github-markdown.css' layer(base);
+@import "remixicon/fonts/remixicon.css" layer(components);
+@import "tocbot/dist/tocbot.css" layer(components);
+@import "./remark-aside.css" layer(components);
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 600px;
+  --breakpoint-md: 720px;
+  --breakpoint-lg: 840px;
+  --breakpoint-xl: 960px;
+  --breakpoint-2xl: 1080px;
+}
+
+@utility container {
+  margin-inline: auto;
+}
+
+@utility text-skin-base { color: rgb(var(--color-text)); }
+@utility text-skin-dodge { color: rgb(var(--color-text-dodge)); }
+@utility text-skin-active { color: rgb(var(--color-text-active)); }
+@utility bg-skin-fill { background-color: rgb(var(--color-fill)); }
+@utility bg-skin-secondary { background-color: rgb(var(--color-fill-secondary)); }
+@utility bg-skin-card { background-color: rgb(var(--color-card)); }
+@utility bg-skin-modal { background-color: rgb(var(--color-modal)); }
+@utility decoration-skin-base { text-decoration-color: rgb(var(--color-border)); }
+@utility decoration-skin-active { text-decoration-color: rgb(var(--color-text-active)); }
+@utility border-skin-normal { border-color: rgb(var(--color-text)); }
+@utility border-skin-base { border-color: rgb(var(--color-border)); }
 
 @font-face {
   font-family: "jetbrains-mono";
@@ -14,6 +36,17 @@
 /**
 覆写tailwindcss 默认样式
  */
+
+@layer base {
+button:not(:disabled),
+[role="button"]:not(:disabled) {
+  cursor: pointer;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-gray-400);
+}
 
 html {
   height: 100%;
@@ -30,6 +63,7 @@ menu {
   list-style: none;
   margin: 0;
   padding: 0;
+}
 }
 
 @layer base {
@@ -83,7 +117,7 @@ menu {
   }
 
   .header-btn {
-    @apply cursor-pointer border rounded py-1 px-2 bg-skin-fill hover:text-skin-active mx-2 z-10
+    @apply cursor-pointer border rounded-sm py-1 px-2 bg-skin-fill hover:text-skin-active mx-2 z-10
   }
 
   /*侧边栏每个栏目共有样式*/
@@ -123,6 +157,7 @@ menu {
   }
 }
 
+@layer components {
 * {
   scroll-behavior: smooth;
 }
@@ -275,4 +310,5 @@ menu {
 
 .MathJax svg {
   display: inline;
+}
 }

@@ -15,7 +15,6 @@ import type {AnalyticsConfig} from "./types/analyticsTypes"
  * recentBlogSize {number} Number of recent articles displayed in the sidebar
  * archivePageSize {number} Number of articles on archive pages
  * postPageSize {number} Number of articles on blog pages
- * feedPageSize {number} Number of articles on feed pages
  * beian {string} Chinese policy
  * asideTagsMaxSize {number}
  *    0: disable,
@@ -34,7 +33,6 @@ export const site = {
   recentBlogSize: 5,
   archivePageSize: 25,
   postPageSize: 10,
-  feedPageSize: 20,
   beian: '',
   asideTagsMaxSize: 0,
 }
@@ -44,18 +42,10 @@ export const site = {
  * lang {string} Default website language
  * codeFoldingStartLines {number}
  * ga {string|false}
- * memosUrl {string} memos server url
- * memosUsername {string} memos login name
- * memosPageSize {number} 10
  */
 export const config = {
   lang: 'en', // en | zh-cn | zh-Hant | cs
   codeFoldingStartLines: 16, // Need to re-run the project to take effect
-
-  // memos config
-  memosUrl: '', // https://xxxx.xxx.xx
-  memosUsername: '', // login name
-  memosPageSize: 10, // number
 }
 
 /**
@@ -71,11 +61,11 @@ export const categories = [
     iconClass: "ri-draft-line",
     href: "/blog/1",
   },
-  // {
-  //   name: "Projects",
-  //   iconClass: "ri-code-box-line",
-  //   href: "/projects",
-  // },
+  {
+    name: "Projects",
+    iconClass: "ri-code-box-line",
+    href: "/projects",
+  },
   {
     name: "Archive",
     iconClass: "ri-archive-line",
@@ -149,23 +139,6 @@ export const donate = {
   // alipayQRCode: "/AliPayQR.png",
   paypalUrl: "https://paypal.me/ismailsunni",
 }
-
-/**
- * Friendship Links Page
- * name {string}
- * url {string}
- * avatar {string}
- * description {string}
- */
-export const friendshipLinks =
-  [
-    // {
-    //   name: "Cirry's Blog",
-    //   url: 'https://cirry.cn',
-    //   avatar: "https://cirry.cn/avatar.png",
-    //   description: '前端开发的日常'
-    // },
-  ]
 
 /**
  * Comment Feature

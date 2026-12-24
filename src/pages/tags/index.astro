@@ -16,7 +16,7 @@ let tagArr = getUniqueTags(blogs);
         tagArr
         &&
           tagArr.map((tag) =>
-            <a class="inline-block truncate m-1 border p-1 text-sm rounded hover:text-skin-active" title={tag} href={getUrl("/tags/") + tag}>{tag}</a>
+            <a class="inline-block truncate m-1 border p-1 text-sm rounded-sm hover:text-skin-active" title={tag} href={getUrl("/tags/") + tag}>{tag}</a>
           )
       )
     }
