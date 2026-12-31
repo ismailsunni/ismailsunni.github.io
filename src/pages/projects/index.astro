@@ -4,51 +4,29 @@ import getUrl from '@/utils/getUrl';
 
 const groups = [
   {
+    name: 'Data & games',
+    projects: [
+      {title: 'One Piece of Data', url: 'https://onepieceofdata.com/', image: 'onepieceofdata', description: 'A database of the One Piece world with analytics, games, and an AI chat.'},
+      {title: 'One Piece of Data Studio', url: '/onepieceofdata-studio/', image: 'onepieceofdata-studio', description: 'Data-driven reels and carousels about the One Piece world.'},
+      {title: 'xPitch', url: '/xpitch/', image: 'xpitch', description: 'Turn a FIT, GPX or TCX match recording into heatmaps, running stats and football metrics.'},
+      {title: 'Erasmus Mundus Explorer', url: '/erasmus-mundus-explorer/', image: 'erasmus-mundus-explorer', description: 'Search and compare the 200 Erasmus Mundus Joint Masters, with deadlines, scholarships and fees.'},
+      {title: 'OrbIS', url: '/games/', image: 'orbis', description: 'Small, no-sign-up games about words, geography, sports and more.'},
+      {title: 'PyTrivia', url: '/pytrivia/', image: 'pytrivia', description: 'Quiz archive from Python Jogja community events, playable in the browser.'},
+    ],
+  },
+  {
     name: 'QGIS & GIS',
     projects: [
       {title: 'QuarkGIS', url: '/quarkgis/', image: 'quarkgis', description: 'Open, edit and share real QGIS projects in your browser, rendered by QGIS itself.'},
-      {title: 'QGIS Developer Explorer', url: '/qgis-developer-explorer/', image: 'qgis-developer-explorer', description: 'Every pull request to qgis/QGIS: who contributes, how much, and how it changed over time.'},
-      {title: 'QGIS Lists Explorer', url: '/qgis-lists-explorer/', image: 'qgis-lists-explorer', description: 'Activity, people and threads of the qgis-developer, qgis-user and qgis-psc mailing lists.'},
-      {title: 'QGIS UC 2026 Schedule', url: '/qgis-uc-2026/', image: 'qgis-uc-2026', description: 'Mobile-friendly schedule viewer for the QGIS User Conference 2026.'},
-      {title: 'Navara × Merapi', url: '/navara-merapi/', image: 'navara-merapi', description: '3D relief of Gunung Merapi with real-time terrain lighting.'},
       {title: 'GSoC 2019', url: '/GSoC-2019/', image: 'gsoc-2019', description: 'My Google Summer of Code 2019 work on QGIS 3D: navigation, bookmarks, billboards and measuring.'},
     ],
-  },
-  {
-    name: 'Football & data',
-    projects: [
-      {title: 'xPitch', url: '/xpitch/', image: 'xpitch', description: 'Turn a FIT, GPX or TCX match recording into heatmaps, running stats and football metrics.'},
-      {title: 'World Cup 2026 Explorer', url: '/world-cup-2026/', image: 'world-cup-2026', description: 'Squads, groups and players of the FIFA World Cup 2026, visualised.'},
-      {title: 'Champions League Travel', url: '/ucl-map/', image: 'ucl-map', description: 'How far every team travels in the UEFA Champions League 2025-26.'},
+    links: [
+      {title: 'QGIS Hub Plugin', url: 'https://github.com/qgis/QGIS-Hub-Plugin', description: 'Browse and install QGIS Hub resources from inside QGIS.'},
+      {title: 'QGIS Resource Sharing', url: 'https://github.com/QGIS-Contribution/QGIS-ResourceSharing', description: 'Share collections of QGIS resources from online repositories.'},
+      {title: 'Encoded Polyline', url: 'https://github.com/ismailsunni/qgis-encoded-polyline', description: 'Load an encoded polyline as a QGIS layer.'},
+      {title: 'QGIS Indonesia User Group', url: 'https://qgis-id.github.io/', description: 'The Indonesian QGIS community.'},
     ],
   },
-  {
-    name: 'One Piece',
-    projects: [
-      {title: 'One Piece of Data', url: 'https://onepieceofdata.com/', image: 'onepieceofdata', description: 'A database of the One Piece world: characters, arcs and stats.'},
-      {title: 'One Piece of Data Studio', url: '/onepieceofdata-studio/', image: 'onepieceofdata-studio', description: 'Data-driven reels and carousels about the One Piece world.'},
-      {title: 'One Piece of Quote', url: '/onepieceofquote/', image: 'onepieceofquote', description: 'Browse and share quotes from One Piece characters.'},
-    ],
-  },
-  {
-    name: 'Study',
-    projects: [
-      {title: 'Erasmus Mundus Explorer', url: '/erasmus-mundus-explorer/', image: 'erasmus-mundus-explorer', description: 'Search and compare the 200 Erasmus Mundus Joint Masters, with deadlines, scholarships and fees.'},
-    ],
-  },
-  {
-    name: 'Games',
-    projects: [
-      {title: 'OrbIS', url: '/games/', image: 'orbis', description: 'Small, no-sign-up games about words, geography, sports and more.'},
-    ],
-  },
-];
-
-const plugins = [
-  {title: 'QGIS Hub Plugin', url: 'https://github.com/qgis/QGIS-Hub-Plugin', description: 'Browse and install QGIS Hub resources from inside QGIS.'},
-  {title: 'QGIS Resource Sharing', url: 'https://github.com/QGIS-Contribution/QGIS-ResourceSharing', description: 'Share collections of QGIS resources from online repositories.'},
-  {title: 'Encoded Polyline', url: 'https://github.com/ismailsunni/qgis-encoded-polyline', description: 'Load an encoded polyline as a QGIS layer.'},
-  {title: 'QGIS Indonesia User Group', url: 'https://qgis-id.github.io/', description: 'The Indonesian QGIS community.'},
 ];
 ---
 
@@ -68,14 +46,11 @@ const plugins = [
           </a>
         ))}
       </div>
+      {group.links && <ul class="space-y-2 mt-6">
+        {group.links.map(p => (
+          <li><a href={p.url} class="font-semibold hover:text-skin-active">{p.title}</a> <span class="text-skin-dodge">— {p.description}</span></li>
+        ))}
+      </ul>}
     </section>
   ))}
-  <section>
-    <h2 class="text-xl font-semibold mb-4">Plugins & community</h2>
-    <ul class="space-y-2">
-      {plugins.map(p => (
-        <li><a href={p.url} class="font-semibold hover:text-skin-active">{p.title}</a> <span class="text-skin-dodge">— {p.description}</span></li>
-      ))}
-    </ul>
-  </section>
 </IndexPage>
