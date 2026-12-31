@@ -5,11 +5,11 @@ comment: false
 
 ## Professionally
 
-I am a software engineer at [Camptocamp](https://camptocamp.com/), working remotely from Yogyakarta, Indonesia. I work mostly on open source Geographic Information Systems (GIS), from web maps to the QGIS ecosystem, including the [QGIS Hub](https://hub.qgis.org/) website and several QGIS plugins. I enjoy software development, problem solving, and learning new technologies. You can check [my GitHub account](https://github.com/ismailsunni) for my latest activity.
+I am a software engineer at [Camptocamp](https://camptocamp.com/), working remotely from Yogyakarta, Indonesia. I build web applications, APIs, data pipelines, and AI assistants, mostly around maps and data. My background is in open source Geographic Information Systems (GIS), from [QGIS](https://qgis.org/) and its plugins to routing engines, 3D, and disaster risk tools like [InaSAFE](https://inasafe.org/). I enjoy software development, problem solving, and learning new technologies. You can check [my GitHub account](https://github.com/ismailsunni) for my latest activity.
 
 I also like building small tools around maps, data, and the things I love. You can find them on the [projects page](/projects/).
 
-Besides GIS, I am also interested in 3D, Visualization, Artificial Intelligence, and Machine Learning. But the most important is, I can make other people's life easier.
+I am especially interested in how Artificial Intelligence can make data easier to explore and understand. But the most important is, I can make other people's life easier.
 
 Feel free to check my [CV](https://github.com/ismailsunni/resume/blob/master/ismail_sunni_resume.pdf)
 
@@ -27,7 +27,7 @@ I also like sharing what I know, through teaching and talks. For example, I taug
 
 I like to spend my free time with my wife (e.g. she cooks and I eat or travelling together). I love football (Forza [Inter](https://www.inter.it/en)!).  I am also interested in [One Piece](https://en.wikipedia.org/wiki/One_Piece) and Math.
 
-Combining my love for One Piece and data, I am building [One Piece of Data](https://onepieceofdata.com), a database of the One Piece world with visualizations and analytics. It is a long-term project that I work on for myself. You can also follow it on [Instagram](https://instagram.com/onepieceofdata).
+Combining my love for One Piece and data, I am building [One Piece of Data](https://onepieceofdata.com), a database of the One Piece world with analytics, games, and an AI chat. It is a long-term project that I work on for myself. You can also follow it on [Instagram](https://instagram.com/onepieceofdata).
 
 Combining my love for football and data, I built [xPitch](https://ismailsunni.id/xpitch/), a browser-based match analyzer for football, mini-soccer, and futsal. Upload a GPS recording (FIT, GPX, or TCX) and it turns the match into positional heatmaps, running and heart-rate stats, and football-specific metrics — all parsed right in your browser.
 

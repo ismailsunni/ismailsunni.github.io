@@ -3,7 +3,7 @@
 
 import type {AnalyticsConfig} from "./types/analyticsTypes"
 
-const tagline = 'Ismail Sunni — software engineer at Camptocamp working on open source GIS and QGIS.'
+const tagline = 'Ismail Sunni — software engineer building with maps, data, and AI.'
 
 /**
  * title {string} website title
@@ -27,7 +27,7 @@ export const site = {
   title: 'Ismail Sunni', // required
   favicon: '/favicon.svg', // required
   tagline, // one line about the author
-  description: `${tagline} Notes on QGIS, data, football, and travel.`,
+  description: `${tagline} Notes on open source, maps, data, football, and travel.`,
   author: "Ismail Sunni", // required
   avatar: '/avatar.png', // required
   url: 'https://ismailsunni.id', // required
