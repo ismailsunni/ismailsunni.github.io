@@ -3,7 +3,7 @@ import PostView from '@/components/PostView.astro'
 import IndexPage from '@/layouts/IndexPage.astro'
 import {getCollectionByName} from "@/utils/getCollectionByName";
 import {orderBySticky} from "@/utils/orderBySticky";
-import {site} from '@/consts'
+import {site, infoLinks} from '@/consts'
 import Pagination from "@/components/Pagination.astro";
 import {ceil, divide} from 'lodash-es'
 
@@ -15,9 +15,22 @@ let sortedPosts = orderBySticky(blogs);
 if (sortedPosts.length > site.postPageSize) {
   sortedPosts = sortedPosts.splice(0, site.postPageSize);
 }
+
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: site.author,
+  url: `${site.url}/`,
+  description: site.tagline,
+  sameAs: infoLinks.map(link => link.outlink).filter(link => link.startsWith('https://')),
+}
 ---
 
 <IndexPage>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(person)}/>
+  <p class="text-skin-base">{site.tagline}</p>
+  <p class="text-skin-dodge my-2">I work mostly on open source Geographic Information Systems (GIS), from web maps to the QGIS ecosystem, including the QGIS Hub website and several QGIS plugins.</p>
+  <div class="divider-horizontal-mini mb-5"></div>
   {
     sortedPosts.map(blog =>
       <PostView blog={blog}></PostView>)

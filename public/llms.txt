@@ -1,0 +1,36 @@
+# Ismail Sunni
+
+> Ismail Sunni — software engineer at Camptocamp working on open source GIS and QGIS.
+
+I work remotely from Yogyakarta, Indonesia. I work mostly on open source Geographic Information Systems (GIS), from web maps to the QGIS ecosystem, including the QGIS Hub website and several QGIS plugins.
+
+- [About](https://ismailsunni.id/about/)
+- [CV](https://github.com/ismailsunni/resume/blob/master/ismail_sunni_resume.pdf)
+- [Blog](https://ismailsunni.id/blog/1/)
+- [RSS](https://ismailsunni.id/rss.xml)
+
+## Main work
+
+- [Swiss federal geoportal](https://map.geo.admin.ch/): Web portal I have worked on.
+- [QGIS Hub](https://hub.qgis.org/): Website I have worked on.
+- [QGIS Hub Plugin](https://github.com/qgis/QGIS-Hub-Plugin): Browse and install QGIS Hub resources from inside QGIS.
+- [QGIS Resource Sharing](https://github.com/QGIS-Contribution/QGIS-ResourceSharing): Share collections of QGIS resources from online repositories.
+- [Encoded Polyline](https://github.com/ismailsunni/qgis-encoded-polyline): Load an encoded polyline as a QGIS layer.
+
+## Side projects
+
+- [All projects](https://ismailsunni.id/projects/)
+- [QuarkGIS](https://ismailsunni.id/quarkgis/): Open, edit and share real QGIS projects in your browser, rendered by QGIS itself.
+- [QGIS Developer Explorer](https://ismailsunni.id/qgis-developer-explorer/): Every pull request to qgis/QGIS: who contributes, how much, and how it changed over time.
+- [QGIS Lists Explorer](https://ismailsunni.id/qgis-lists-explorer/): Activity, people and threads of the qgis-developer, qgis-user and qgis-psc mailing lists.
+- [GSoC 2019](https://ismailsunni.id/GSoC-2019/): My Google Summer of Code 2019 work on QGIS 3D: navigation, bookmarks, billboards and measuring.
+- [xPitch](https://ismailsunni.id/xpitch/): Turn a FIT, GPX or TCX match recording into heatmaps, running stats and football metrics.
+- [One Piece of Data](https://onepieceofdata.com/): A database of the One Piece world: characters, arcs and stats.
+- [Erasmus Mundus Explorer](https://ismailsunni.id/erasmus-mundus-explorer/): Search and compare the 200 Erasmus Mundus Joint Masters, with deadlines, scholarships and fees.
+
+## Contact
+
+- Email: imajimatika@gmail.com
+- [GitHub](https://github.com/ismailsunni)
+- [X](https://x.com/ismailsunni)
+- [Instagram](https://instagram.com/ismail.sunni)

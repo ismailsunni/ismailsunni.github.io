@@ -3,6 +3,8 @@
 
 import type {AnalyticsConfig} from "./types/analyticsTypes"
 
+const tagline = 'Ismail Sunni — software engineer at Camptocamp working on open source GIS and QGIS.'
+
 /**
  * title {string} website title
  * favicon {string} website favicon url
@@ -24,7 +26,8 @@ import type {AnalyticsConfig} from "./types/analyticsTypes"
 export const site = {
   title: 'Ismail Sunni', // required
   favicon: '/favicon.svg', // required
-  description: 'Ismail Sunni — software engineer at Camptocamp working on open source GIS and QGIS. Notes on QGIS, data, football, and travel.',
+  tagline, // one line about the author
+  description: `${tagline} Notes on QGIS, data, football, and travel.`,
   author: "Ismail Sunni", // required
   avatar: '/avatar.png', // required
   url: 'https://ismailsunni.id', // required
